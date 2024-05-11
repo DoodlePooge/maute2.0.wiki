@@ -43,10 +43,32 @@ Command Example: `git restore --staged ./src/pages/Bryan.tsx` Unstage changes fr
 
 
 ## git commit
+`git commit`: Commits the changes to the branch locally. These solidify the changes into the branch before further changes or pushing it to the repository.
+
+Command Example: `git commit -m "update my content"` the tag `-m` stands for message. It's good to have a descriptive message that describes the changes made.
+
 ### UI Equivalent
+![image](https://github.com/DoodlePooge/maute2.0/assets/22328238/ebad4387-49e7-482c-8df2-29e26aab77bd)
+
+
 ## git push
+`git push`: pushes all commits to the repository. This updates your remote version of the branch to match the local (the one you changed).
+
 ### UI Equivalent
+![image](https://github.com/DoodlePooge/maute2.0/assets/22328238/b5bdb6c9-eecc-4806-9c4f-eda36c40ef77)
+
+
 ## git pull
+`git pull`: updates your local environment to match anything **new** from the remote version of the branch. You will likely never need this.
+
 ### UI Equivalent
+Sync changes does a pull before pushing.
+
+![image](https://github.com/DoodlePooge/maute2.0/assets/22328238/e6aa5379-bcfb-44ee-9645-7e577255d040)
+
+
 ## git checkout
+`git checkout [branch name]`: changes which branch you are making changes to. You will likely not need this unless you open a codespace on main or a different branch by accident.
+
 ### UI Equivalent
+![image](https://github.com/DoodlePooge/maute2.0/assets/22328238/fafb90d8-18ad-480b-8742-5d83155a49a0)
