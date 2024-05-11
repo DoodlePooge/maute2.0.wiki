@@ -52,4 +52,5 @@ git-commit:
 
 ## Using the terminal
 The terminal is located at the bottom window alone with Output, Problems, and Comments. Most of the time we will only need the Terminal:
+
 ![image](https://github.com/DoodlePooge/maute2.0/assets/22328238/eac82714-b703-4a76-a595-e066d21824cf)
