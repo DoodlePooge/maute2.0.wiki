@@ -15,4 +15,4 @@ Need to make changes to the site? This page has the steps.
 
 4. Using [git commands](https://github.com/DoodlePooge/maute2.0/wiki/Git-Basics), commit your desired changes and push them up
 5. [Create a pull request](https://github.com/DoodlePooge/maute2.0/wiki/Pull-Requests) and then merge it to production
-6. Wait for the pipeline to succeed and see your new changes on the site!
+6. Wait for the github action called [🚀 Deploy on push master](https://github.com/DoodlePooge/maute2.0/actions) to succeed and see your new changes on the site!
