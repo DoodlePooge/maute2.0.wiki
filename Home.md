@@ -7,7 +7,7 @@ Need to make changes to the site? This page has the steps.
     * This is for tracking purposes. You can technically skip to creating a branch.
 2. [Open Codespaces](https://github.com/DoodlePooge/maute2.0/wiki/Open-Codespaces) with the new branch that you created
     * With github codespaces, no outside programs are required.
-    * This page also contains the useful commands
+    * This page also explains some of the useful commands
 3. Make changes and run the development build to see what your changes look like
     * Use the command `make run` to run the dev build. The terminal will have a link to open.
       
